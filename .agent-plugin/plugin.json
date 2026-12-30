@@ -1,0 +1,27 @@
+{
+  "name": "perangkat-pembelajaran",
+  "version": "1.1.0",
+  "description": "Menyusun TP, ATP, Prota, Prosem, RPM, komik dan video pembelajaran guru Indonesia dari CP resmi BSKAP.",
+  "author": {
+    "name": "Ahmad Saoghi"
+  },
+  "skills": [
+    "skills/perangkat-pembelajaran"
+  ],
+  "interface": {
+    "displayName": "Perangkat Pembelajaran",
+    "shortDescription": "TP, ATP, Prota, Prosem, RPM, komik dan video pembelajaran dari CP resmi BSKAP.",
+    "longDescription": "Skill menyusun perangkat pembelajaran guru Indonesia: TP, ATP, Prota, Prosem, Rencana Pembelajaran Mendalam, komik pembelajaran, dan video pembelajaran, dengan CP disalin verbatim dari BSKAP, rantai konsistensi antar dokumen, dan pemeriksaan jumlah JP.",
+    "developerName": "Ahmad Saoghi",
+    "category": "Education",
+    "capabilities": [
+      "TP",
+      "ATP",
+      "Prota",
+      "Prosem",
+      "RPM",
+      "Komik Pembelajaran",
+      "Video Pembelajaran"
+    ]
+  }
+}
